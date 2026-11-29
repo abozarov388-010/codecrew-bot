@@ -56,19 +56,19 @@ async function handleUpdate(update) {
     waitingUsers.delete(chatId);
     await sendMessage(
       chatId,
-      '🕒 Mashg‘ulotlar jadvali:\n\n• Seshanba: 14:30 – 16:00\n• Payshanba: 14:30 – 16:00\n• Shanba: 10:00 – 12:00 (Amaliyot kuni)'
+      '🕒 Mashg‘ulotlar jadvali:\n\n• Seshanba: 11:30 – 12:30\n• Payshanba: 11:30 – 12:30\n• Shanba: 10:00 – 11:00 (Amaliyot kuni)'
     );
-  } else if (text === '📝 Klubga a’zo bo‘lish') {
+  } else if (text === '📝 Klubga qo‘shilish uchun') {
     waitingUsers.add(chatId);
     await sendMessage(
       chatId,
-      '✍️ Klubga a’zo bo‘lish uchun ism-familiyangiz, yoshingiz, sinfingiz va qaysi yo‘nalishga qiziqishingizni shu yerga yozib qoldiring!\n\nTez orada klub admini siz bilan bog‘lanadi.'
+      '✍️ Klubga qo‘shilish uchun ism-familiyangiz, yoshingiz, sinfingiz va qaysi yo‘nalishga qiziqishingizни shu yerga yozib qoldiring!\n\nTez orada klub admini siz bilan bog‘lanadi.'
     );
   } else if (text === '📞 Bog‘lanish') {
     waitingUsers.delete(chatId);
     await sendMessage(
       chatId,
-      '👨‍💻 Klub koordinatori: @Afzalbek\n📍 Manzil: Maktab informatika xonasi'
+      '👨‍💻 Klub koordinatori: @https://t.me/afzal_bek_0210\n📍 Manzil: Maktab informatika xonasi'
     );
   } else if (waitingUsers.has(chatId)) {
     waitingUsers.delete(chatId);
@@ -113,4 +113,5 @@ http.createServer((req, res) => {
   res.writeHead(200, { "Content-Type": "text/plain" });
   res.end("Bot is alive!");
 }).listen(process.env.PORT || 3000);
+
 
