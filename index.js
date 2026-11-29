@@ -68,7 +68,7 @@ async function handleUpdate(update) {
     waitingUsers.delete(chatId);
     await sendMessage(
       chatId,
-      '👨‍💻 Klub koordinatori: @https://t.me/afzal_bek_0210\n📍 Manzil: Maktab informatika xonasi'
+      '👨‍💻 Klub koordinatori: @afzal_bek_0210\n📍 Manzil: Maktab informatika xonasi'
     );
   } else if (waitingUsers.has(chatId)) {
     waitingUsers.delete(chatId);
