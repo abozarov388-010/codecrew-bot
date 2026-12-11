@@ -114,5 +114,11 @@ http.createServer((req, res) => {
   res.end("Bot is alive!");
 }).listen(process.env.PORT || 3000);
 
-} else if (text === '📝 Klubga qo‘shilish uchun') {
+if (text === '📝 Klubga a’zo bo‘lish') {
+  waitingUsers.add(chatId);
+  await sendMessage(
+    chatId,
+    '✍️ Klubga a’zo bo‘lish uchun ism-familiyangiz, yoshingiz, sinfingiz va qaysi yo‘nalishga qiziqishingizни shu yerga yozib qoldiring!\n\nTez orada klub admini siz bilan bog‘lanadi.'
+  );
+}
 
